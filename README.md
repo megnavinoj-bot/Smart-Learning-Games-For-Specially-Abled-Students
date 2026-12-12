@@ -25,13 +25,7 @@ The platform features **15 clinically structured serious games across five devel
 
 ---
 
-## 👨‍💻 Author Profile & Academic Credentials
 
-* **Author:** **Swaraj Krishna P P**
-* **Academic Background:** Graduate in Computer Science & Engineering (B.Tech CSE), Class of 2026
-* **Institution:** **APJ Abdul Kalam Technological University (KTU)**, Kerala, India
-* **Specialization & Focus Areas:** Artificial Intelligence, Machine Learning, Real-Time Computer Vision, Reinforcement Learning, Assistive HealthTech & Serious Games for Neurodevelopmental Intervention
-* **Engineering Philosophy:** Building high-impact, clinically grounded assistive technologies that translate theoretical machine learning into accessible, dignified, and transformative real-world applications.
 
 ---
 
@@ -661,7 +655,3 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ---
 
-<p align="center">
-  <b>Designed and Engineered by Swaraj Krishna P P</b><br>
-  <i>Computer Science & Engineering • APJ Abdul Kalam Technological University (KTU) • Class of 2026</i>
-</p>
